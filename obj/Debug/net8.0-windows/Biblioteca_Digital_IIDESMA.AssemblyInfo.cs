@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Biblioteca_Digital_IIDESMA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+11832f9ba92298d6f741e2839dfb2b73af132633")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59be1a8731a78d104490390d8b529897b4fd03fd")]
 [assembly: System.Reflection.AssemblyProductAttribute("Biblioteca_Digital_IIDESMA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Biblioteca_Digital_IIDESMA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -66,7 +66,7 @@
             // 
             tu_usuario.AutoSize = true;
             tu_usuario.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            tu_usuario.Location = new Point(377, 104);
+            tu_usuario.Location = new Point(387, 104);
             tu_usuario.Name = "tu_usuario";
             tu_usuario.Size = new Size(67, 20);
             tu_usuario.TabIndex = 3;
