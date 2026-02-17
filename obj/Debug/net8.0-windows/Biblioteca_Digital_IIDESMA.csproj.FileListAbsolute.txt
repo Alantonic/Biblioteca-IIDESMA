@@ -17,3 +17,4 @@ C:\Users\alanv\source\repos\Biblioteca_Digital_IIDESMA\Biblioteca_Digital_IIDESM
 C:\Users\alanv\source\repos\Biblioteca_Digital_IIDESMA\Biblioteca_Digital_IIDESMA\obj\Debug\net8.0-windows\Biblioteca_Digital_IIDESMA.pdb
 C:\Users\alanv\source\repos\Biblioteca_Digital_IIDESMA\Biblioteca_Digital_IIDESMA\obj\Debug\net8.0-windows\Biblioteca_Digital_IIDESMA.genruntimeconfig.cache
 C:\Users\alanv\source\repos\Biblioteca_Digital_IIDESMA\Biblioteca_Digital_IIDESMA\obj\Debug\net8.0-windows\ref\Biblioteca_Digital_IIDESMA.dll
+C:\Users\alanv\source\repos\Biblioteca_Digital_IIDESMA\Biblioteca_Digital_IIDESMA\obj\Debug\net8.0-windows\Biblioteca_Digital_IIDESMA.sourcelink.json

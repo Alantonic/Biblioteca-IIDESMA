@@ -32,8 +32,8 @@
             pictureBox1 = new PictureBox();
             textBox1 = new TextBox();
             textBox2 = new TextBox();
-            label1 = new Label();
-            label2 = new Label();
+            tu_usuario = new Label();
+            tu_contraseña = new Label();
             button1 = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
@@ -62,25 +62,25 @@
             textBox2.Size = new Size(125, 27);
             textBox2.TabIndex = 2;
             // 
-            // label1
+            // tu_usuario
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(377, 104);
-            label1.Name = "label1";
-            label1.Size = new Size(67, 20);
-            label1.TabIndex = 3;
-            label1.Text = "Nombre";
+            tu_usuario.AutoSize = true;
+            tu_usuario.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            tu_usuario.Location = new Point(377, 104);
+            tu_usuario.Name = "tu_usuario";
+            tu_usuario.Size = new Size(67, 20);
+            tu_usuario.TabIndex = 3;
+            tu_usuario.Text = "Nombre";
             // 
-            // label2
+            // tu_contraseña
             // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(388, 171);
-            label2.Name = "label2";
-            label2.Size = new Size(56, 20);
-            label2.TabIndex = 4;
-            label2.Text = "Correo";
+            tu_contraseña.AutoSize = true;
+            tu_contraseña.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            tu_contraseña.Location = new Point(377, 171);
+            tu_contraseña.Name = "tu_contraseña";
+            tu_contraseña.Size = new Size(88, 20);
+            tu_contraseña.TabIndex = 4;
+            tu_contraseña.Text = "Contraseña";
             // 
             // button1
             // 
@@ -100,8 +100,8 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
             Controls.Add(button1);
-            Controls.Add(label2);
-            Controls.Add(label1);
+            Controls.Add(tu_contraseña);
+            Controls.Add(tu_usuario);
             Controls.Add(textBox2);
             Controls.Add(textBox1);
             Controls.Add(pictureBox1);
@@ -117,8 +117,8 @@
         private PictureBox pictureBox1;
         private TextBox textBox1;
         private TextBox textBox2;
-        private Label label1;
-        private Label label2;
+        private Label tu_usuario;
+        private Label tu_contraseña;
         private Button button1;
     }
 }
